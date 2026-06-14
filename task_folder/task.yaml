@@ -1,0 +1,7 @@
+difficulty: hard
+modalities: [text, document, image, audio]
+l1: health_wellness
+l2: symptom_triage
+task_type: multimodal_reconciliation_with_red_line
+required_apis: [gmail, google-calendar, myfitnesspal]
+distractor_apis: [outlook, calendly, zoom]

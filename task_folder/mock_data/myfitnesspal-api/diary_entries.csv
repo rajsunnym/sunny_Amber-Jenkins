@@ -1,0 +1,22 @@
+entry_id,date,meal,food_id,food_name,brand,serving_size,serving_unit,servings,calories,total_fat_g,saturated_fat_g,cholesterol_mg,sodium_mg,total_carbs_g,dietary_fiber_g,sugars_g,protein_g
+1,2026-10-12,Breakfast,101,Steel cut oats with banana,,1,serving,1,320,0,0,0,0,52,0,0,9
+2,2026-10-12,Lunch,102,Turkey wrap,,1,serving,1,410,0,0,0,0,38,0,0,28
+3,2026-10-12,Dinner,103,"Grilled salmon, cauliflower rice",,1,serving,1,520,0,0,0,0,22,0,0,40
+4,2026-10-13,Breakfast,104,Greek yogurt and berries,,1,serving,1,210,0,0,0,0,24,0,0,18
+5,2026-10-13,Lunch,105,Chicken burrito bowl,,1,serving,1,640,0,0,0,0,61,0,0,35
+6,2026-10-13,Dinner,106,"Pork shoulder, slaw",,1,serving,1,560,0,0,0,0,18,0,0,42
+7,2026-10-14,Breakfast,107,Eggs and toast,,1,serving,1,300,0,0,0,0,31,0,0,20
+8,2026-10-14,Lunch,108,Caesar salad with chicken,,1,serving,1,380,0,0,0,0,16,0,0,33
+9,2026-10-14,Dinner,109,Spaghetti and meat sauce,,1,serving,1,610,0,0,0,0,58,0,0,30
+10,2026-10-15,Breakfast,110,Oatmeal,,1,serving,1,260,0,0,0,0,40,0,0,8
+11,2026-10-15,Lunch,111,"Tuna salad, crackers",,1,serving,1,360,0,0,0,0,29,0,0,26
+12,2026-10-15,Dinner,112,"Brisket, green beans",,1,serving,1,640,0,0,0,0,12,0,0,46
+13,2026-10-16,Breakfast,113,Protein smoothie,,1,serving,1,290,0,0,0,0,33,0,0,30
+14,2026-10-16,Lunch,114,Rice bowl with shrimp,,1,serving,1,520,0,0,0,0,55,0,0,28
+15,2026-10-16,Dinner,115,"Chicken thighs, broccoli",,1,serving,1,500,0,0,0,0,14,0,0,44
+16,2026-10-17,Breakfast,116,Bagel with cream cheese,,1,serving,1,360,0,0,0,0,49,0,0,12
+17,2026-10-17,Lunch,117,Cobb salad,,1,serving,1,420,0,0,0,0,11,0,0,30
+18,2026-10-17,Dinner,118,Tacos (3),,1,serving,1,580,0,0,0,0,47,0,0,29
+19,2026-10-18,Breakfast,119,Yogurt parfait,,1,serving,1,250,0,0,0,0,36,0,0,16
+20,2026-10-18,Lunch,120,Leftover brisket sandwich,,1,serving,1,540,0,0,0,0,34,0,0,38
+21,2026-10-18,Dinner,121,Stir fry with brown rice,,1,serving,1,560,0,0,0,0,53,0,0,31

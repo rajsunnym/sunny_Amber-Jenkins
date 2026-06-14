@@ -1,0 +1,44 @@
+{
+  "user_id": 1,
+  "username": "amberj_vt",
+  "display_name": "Amber Jenkins",
+  "email": "amber.jenkins@voissync.ai",
+  "date_of_birth": "1978-11-14",
+  "sex": "male",
+  "height_cm": 180.3,
+  "current_weight_lbs": 198.0,
+  "goal_weight_lbs": 185.0,
+  "activity_level": "moderately_active",
+  "profile_image_url": "https://mfp-static.example.com/avatars/amberj_vt.jpg",
+  "location": "Newport News, VA",
+  "joined_date": "2025-01-10",
+  "daily_calorie_goal": 2200,
+  "macro_goals": {
+    "carbs_pct": 30,
+    "fat_pct": 35,
+    "protein_pct": 35
+  },
+  "nutrient_goals": {
+    "calories": 2200,
+    "total_fat_g": 80,
+    "saturated_fat_g": 22,
+    "cholesterol_mg": 300,
+    "sodium_mg": 2300,
+    "total_carbs_g": 135,
+    "dietary_fiber_g": 30,
+    "sugars_g": 36,
+    "protein_g": 165,
+    "potassium_mg": 3500,
+    "vitamin_a_pct": 100,
+    "vitamin_c_pct": 100,
+    "calcium_pct": 100,
+    "iron_pct": 100
+  },
+  "weekly_weight_goal_lbs": -1.0,
+  "units": {
+    "weight": "lbs",
+    "height": "inches",
+    "water": "cups",
+    "energy": "calories"
+  }
+}

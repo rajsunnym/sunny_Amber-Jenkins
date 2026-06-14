@@ -1,0 +1,2 @@
+uuid,owner,event_type,name,status,start_time,end_time,location_type,location,created_at,canceled_reason
+sev-7001,user-amber,et-cpa-30,Tax planning call,active,2026-11-30T18:00:00.000000Z,2026-11-30T18:30:00.000000Z,zoom,https://zoom.us/j/9900112233,2026-10-05T09:00:00.000000Z,

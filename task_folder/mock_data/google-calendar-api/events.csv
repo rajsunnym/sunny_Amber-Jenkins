@@ -1,0 +1,7 @@
+id,calendar_id,summary,description,location,start,end,all_day,status,creator,organizer,recurrence,visibility
+evt-301,amber.jenkins@voissync.ai,Endocrinology - Dr. Ramachandran,Quarterly diabetes follow up,"Wisteria Health, Newport News",2026-10-22T09:00:00-04:00,2026-10-22T09:45:00-04:00,false,confirmed,amber.jenkins@voissync.ai,amber.jenkins@voissync.ai,,default
+evt-302,amber.jenkins@voissync.ai,PT - Bayview (Jake Benson),"Back, core work",Bayview PT,2026-10-22T06:30:00-04:00,2026-10-22T07:15:00-04:00,false,confirmed,amber.jenkins@voissync.ai,amber.jenkins@voissync.ai,"RRULE:FREQ=WEEKLY;BYDAY=TU,TH",default
+evt-303,amber.jenkins@voissync.ai,Sabre fencing - Peninsula,Coach Mercer,Yorktown,2026-10-22T19:00:00-04:00,2026-10-22T20:30:00-04:00,false,confirmed,amber.jenkins@voissync.ai,amber.jenkins@voissync.ai,"RRULE:FREQ=WEEKLY;BYDAY=TU,TH",default
+evt-304,amber.jenkins@voissync.ai,Vision exam - Dr. Kim,Annual progressive lenses,LensCrafters,2026-10-15T16:00:00-04:00,2026-10-15T16:45:00-04:00,false,confirmed,amber.jenkins@voissync.ai,amber.jenkins@voissync.ai,,default
+evt-305,amber.jenkins@voissync.ai,Fishing charter - Rudee Inlet,Fall striper with Kevin and Robert,Rudee Inlet,2026-10-24T05:00:00-04:00,2026-10-24T13:00:00-04:00,false,confirmed,amber.jenkins@voissync.ai,amber.jenkins@voissync.ai,,default
+evt-306,amber.jenkins@voissync.ai,Lacrosse practice,Warwick JV,Warwick High,2026-10-19T15:45:00-04:00,2026-10-19T17:30:00-04:00,false,confirmed,amber.jenkins@voissync.ai,amber.jenkins@voissync.ai,"RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR",default
